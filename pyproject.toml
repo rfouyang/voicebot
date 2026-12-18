@@ -1,0 +1,11 @@
+[project]
+name = "voicebot"
+version = "0.1.0"
+description = "Voicebot application"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "httpx>=0.29.0",
+    "python-dotenv>=1.2.4",
+    "websockets>=14,<16",
+]
